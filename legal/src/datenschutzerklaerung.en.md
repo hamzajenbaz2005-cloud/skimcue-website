@@ -94,10 +94,25 @@ with **Stripe** behind it as the payment provider.
 The legal basis is Art. 6(1)(b) GDPR: without this processing no trial can be
 set up, no purchase settled and no licence restored.
 
-> **[To be completed before publication]** The exact company name, address and
-> privacy policy of ExtensionPay, and the Stripe entity responsible for you,
-> must be taken from the provider account's contract documents and named here.
-> See [`README.md`](README.md), item 1.
+**Who the recipients are.** ExtensionPay states that it is run by Glen
+Chiacchieri and it is based in the United States. According to extensionpay.com
+the service stores no identifying data beyond the email address and no card
+data. On the Stripe side, the contracting entity for businesses in the European
+Economic Area is, per Stripe's own list of contracting entities,
+**Stripe Payments Europe, Limited** (Ireland); part of the processing is done
+by **Stripe, Inc.** in the USA.
+
+**Google Analytics on ExtensionPay's pages.** ExtensionPay states that it runs
+Google Analytics on extensionpay.com, though not inside extensions. So when you
+start a trial, buy, or restore a licence, you leave SkimCue and are on a page
+of that provider on which Google analytics runs — something SkimCue's provider
+neither controls nor learns anything from.
+
+> **[Still open]** ExtensionPay publishes no privacy policy, no terms and no
+> imprint at extensionpay.com (as at 8 December 2026). It was therefore not
+> possible to evidence which Art. 46 GDPR safeguard the transfer there relies
+> on, or whether an Art. 28 GDPR processing agreement exists. This will be
+> settled before anything goes on sale.
 
 ## 7. The only network request the extension itself makes
 
@@ -139,15 +154,19 @@ aggregated statistics with no personal reference.
 
 ## 11. Transfers to third countries
 
-ExtensionPay is operated from the **United States**; Stripe and Google also
-process data partly in the USA. A transfer to a third country therefore takes
-place. It is based on Art. 6(1)(b) GDPR together with the safeguards used by
-each provider under Art. 46 GDPR (standard contractual clauses), or on an
-adequacy decision where the recipient is certified under one.
+All three recipients also process data in the **United States**. What each
+transfer relies on is set out one by one, because it differs one by one:
 
-> **[To be completed before publication]** For each of the three recipients,
-> the basis actually relied on must be evidenced. See [`README.md`](README.md),
-> item 2.
+| Recipient | Basis for the transfer |
+| --- | --- |
+| **Stripe** | Stripe, Inc. is certified under the EU-U.S. Data Privacy Framework and says so in its privacy policy; alongside that, Stripe uses the European Commission's standard contractual clauses. |
+| **Google** | Google LLC is certified under the EU-U.S. Data Privacy Framework and says so in its data transfer frameworks page; alongside that, Google relies on adequacy decisions and standard contractual clauses. |
+| **ExtensionPay** | Not evidenced. No certification and no Art. 46 GDPR safeguard is published. The transfer of the email address therefore relies on **Art. 49(1)(b) GDPR**: it is necessary to perform the contract you yourself started by beginning a trial or buying. Nothing beyond that address is transferred. |
+
+> **[Still open]** The basis for the transfer to ExtensionPay is a fallback,
+> not a lasting answer. Before anything goes on sale, it will be settled with
+> the provider whether an Art. 46 safeguard and an Art. 28 agreement can be
+> put in place.
 
 ## 12. Retention
 

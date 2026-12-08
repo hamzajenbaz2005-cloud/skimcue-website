@@ -42,13 +42,13 @@ const TEXT = {
   en: {
     home: 'Home', back: '← Back to skimcue', legal: 'Legal documents',
     draft: 'These documents are <strong>not yet in force</strong>. SkimCue has not been published, nothing is on sale, and no contract has been concluded with anyone. They are published now so they can be read before that changes.',
-    open: ' Two passages are still marked as to be completed: the exact corporate details of the payment providers, and the stated basis for each transfer outside the EU.',
+    open: ' One point is still open and is marked as such in the text: ExtensionPay publishes no privacy policy and no terms, so the safeguard covering the transfer of an email address to it could not be evidenced.',
     auth: 'The German version is the authoritative one; this English version is a convenience translation.'
   },
   de: {
     home: 'Startseite', back: '← Zurück zu skimcue', legal: 'Rechtsdokumente',
     draft: 'Diese Dokumente sind <strong>noch nicht in Kraft</strong>. SkimCue ist nicht veröffentlicht, nichts ist käuflich, und es wurde mit niemandem ein Vertrag geschlossen. Sie stehen hier, damit man sie lesen kann, bevor sich das ändert.',
-    open: ' Zwei Stellen sind weiterhin als zu ergänzen gekennzeichnet: die genauen Firmendaten der Zahlungsdienstleister und die jeweils benannte Grundlage für die Übermittlung außerhalb der EU.',
+    open: ' Ein Punkt ist weiterhin offen und im Text gekennzeichnet: ExtensionPay veröffentlicht weder eine Datenschutzerklärung noch Nutzungsbedingungen, sodass sich die Garantie für die Übermittlung einer E-Mail-Adresse dorthin nicht belegen ließ.',
     auth: 'Maßgeblich ist die deutsche Fassung.'
   }
 };
@@ -240,7 +240,7 @@ body + '\n' +
 let n = 0;
 DOCS.forEach(function (doc) {
   const md = fs.readFileSync(path.join(SRC, doc.md), 'utf8');
-  const flagged = /Vor Veröffentlichung zu ergänzen|To be completed before publication/.test(md);
+  const flagged = /\[Noch offen\]|\[Still open\]/.test(md);
   fs.writeFileSync(path.join(OUT, doc.out), page(doc, render(md), flagged));
   n++;
   console.log('wrote legal/' + doc.out + (flagged ? '  (carries a placeholder notice)' : ''));

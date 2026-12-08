@@ -106,11 +106,27 @@ Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO: ohne diese Verarbeitung lässt
 sich weder eine Testphase einrichten noch ein Kauf abwickeln noch eine Lizenz
 wiederherstellen.
 
-> **[Vor Veröffentlichung zu ergänzen]** Der genaue Firmenname, die Anschrift
-> und die Datenschutzerklärung von ExtensionPay sowie die für Sie zuständige
-> Stripe-Gesellschaft sind aus den Vertragsunterlagen des Anbieterkontos zu
-> übernehmen und hier namentlich einzutragen. Siehe
-> [`README.md`](README.md), Punkt 1.
+**Wer die Empfänger sind.** ExtensionPay wird nach eigenen Angaben von Glen
+Chiacchieri betrieben und ist in den Vereinigten Staaten ansässig. Nach den
+Angaben auf extensionpay.com speichert der Dienst außer der E-Mail-Adresse
+keine identifizierenden Daten und keine Kartendaten. Vertragspartner auf Seiten
+von Stripe ist für Unternehmen im Europäischen Wirtschaftsraum nach Stripes
+eigener Vertragsübersicht die **Stripe Payments Europe, Limited** (Irland);
+Teile der Verarbeitung übernimmt die **Stripe, Inc.** in den USA.
+
+**Google Analytics auf den Seiten von ExtensionPay.** ExtensionPay gibt an,
+Google Analytics auf extensionpay.com einzusetzen, in Erweiterungen dagegen
+nicht. Wenn Sie eine Testphase starten, kaufen oder eine Lizenz
+wiederherstellen, verlassen Sie SkimCue und sind auf einer Seite dieses
+Anbieters, auf der eine Analyse durch Google läuft, auf die der Anbieter von
+SkimCue keinen Einfluss hat und von der er nichts erfährt.
+
+> **[Noch offen]** ExtensionPay veröffentlicht unter extensionpay.com weder
+> eine Datenschutzerklärung noch Nutzungsbedingungen oder ein Impressum
+> (Stand 8. Dezember 2026). Es ließ sich deshalb nicht belegen, auf welche
+> Garantie nach Art. 46 DSGVO sich die Übermittlung dorthin stützt und ob ein
+> Auftragsverarbeitungsvertrag nach Art. 28 DSGVO besteht. Dieser Punkt wird
+> geklärt, bevor der Verkauf beginnt.
 
 ## 7. Die einzige Netzanfrage der Erweiterung selbst
 
@@ -155,16 +171,20 @@ Anbieter erhält daraus nur aggregierte Statistiken ohne Personenbezug.
 
 ## 11. Übermittlung in Drittländer
 
-ExtensionPay wird aus den **Vereinigten Staaten** betrieben; Stripe und Google
-verarbeiten Daten ebenfalls teilweise in den USA. Damit findet eine
-Übermittlung in ein Drittland statt. Sie stützt sich auf Art. 6 Abs. 1 lit. b
-DSGVO in Verbindung mit den von den jeweiligen Anbietern verwendeten
-Garantien nach Art. 46 DSGVO (Standardvertragsklauseln) beziehungsweise auf
-einen Angemessenheitsbeschluss, soweit der Empfänger danach zertifiziert ist.
+Alle drei Empfänger verarbeiten Daten auch in den **Vereinigten Staaten**.
+Worauf sich die Übermittlung jeweils stützt, steht hier einzeln, weil es sich
+einzeln unterscheidet:
 
-> **[Vor Veröffentlichung zu ergänzen]** Für jeden der drei Empfänger ist zu
-> belegen, worauf die Übermittlung konkret gestützt wird. Siehe
-> [`README.md`](README.md), Punkt 2.
+| Empfänger | Grundlage der Übermittlung |
+| --- | --- |
+| **Stripe** | Die Stripe, Inc. ist nach dem EU-US-Datenschutzrahmen (EU-U.S. Data Privacy Framework) zertifiziert und erklärt dies in ihrer Datenschutzerklärung; daneben setzt Stripe die Standardvertragsklauseln der Europäischen Kommission ein. |
+| **Google** | Die Google LLC ist nach dem EU-US-Datenschutzrahmen zertifiziert und erklärt dies in ihren Rahmenbedingungen für Datenübermittlungen; daneben stützt sich Google auf Angemessenheitsbeschlüsse und Standardvertragsklauseln. |
+| **ExtensionPay** | Nicht belegt. Es ist keine Zertifizierung und keine Garantie nach Art. 46 DSGVO veröffentlicht. Die Übermittlung der E-Mail-Adresse stützt sich daher auf **Art. 49 Abs. 1 lit. b DSGVO**: sie ist erforderlich, um den Vertrag zu erfüllen, den Sie mit dem Start einer Testphase oder einem Kauf selbst angestoßen haben. Mehr als diese Adresse wird nicht übermittelt. |
+
+> **[Noch offen]** Die Grundlage für die Übermittlung an ExtensionPay ist eine
+> Auffangregelung, keine dauerhafte Lösung. Vor dem Verkaufsstart wird mit dem
+> Anbieter geklärt, ob eine Garantie nach Art. 46 DSGVO und ein Vertrag nach
+> Art. 28 DSGVO zustande kommen.
 
 ## 12. Speicherdauer
 
