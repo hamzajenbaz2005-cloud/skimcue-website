@@ -62,9 +62,12 @@ released.
 (3) In both cases this is a **one-time payment**. There is no subscription,
 nothing renews and nothing expires after purchase.
 
-(4) All prices are final prices. **The Provider is a small business within the
-meaning of Section 19 of the German VAT Act; VAT is neither shown nor
-levied.**
+(4) All prices are final prices: the amount shown is the amount charged. The
+Provider is a small business within the meaning of Section 19 of the German
+VAT Act. Tax is calculated by the payment provider from the country the
+purchase is made from; whether the final price contains VAT is shown on the
+receipt. The tax treatment of cross-border sales is currently being checked,
+see the [legal notice](impressum.en.md).
 
 (5) The price displayed in the popup at the time of purchase applies. The
 Provider may change prices for future purchases; licences already bought are

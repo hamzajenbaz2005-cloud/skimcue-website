@@ -45,8 +45,16 @@ We will carry out such reimbursement using the same means of payment as you
 used for the initial transaction, unless you have expressly agreed otherwise;
 in any event, you will not incur any fees as a result of such reimbursement.
 
-Your Pro licence ends with the refund. The free version remains available to
-you unchanged.
+Your right to use Pro ends with the refund. The free version remains
+available to you unchanged.
+
+**How the licence is actually switched off.** The licensing service,
+ExtensionPay, does not withdraw paid status by itself when a one-time
+payment is refunded; the provider has to ask for that separately, which he
+does immediately after refunding. Until it has been carried out, the Pro
+features may keep working on your device for a few days. You are not
+disadvantaged by this: the money is already back, nothing is re-charged,
+and no compensation for use in that period is claimed.
 
 ### Early expiry of the right of withdrawal
 
@@ -122,10 +130,13 @@ withdrawal in Part 1.
 4. Depending on your bank it usually takes **five to ten working days** for
    the money to arrive. That time sits with the payment providers and the
    banks, not with the Provider.
-5. The Pro licence becomes invalid with the refund. At the next licence check
-   the extension falls back to the free version, which keeps working
-   unchanged. Your preferences and your Insights data are untouched — they
-   only ever existed in your browser.
+5. In parallel, the Provider asks the licensing service to remove the paid
+   status. That step has to be triggered by hand there; it does not happen
+   automatically with the refund.
+6. Once it has been carried out, the extension falls back at the next licence
+   check to the free version, which keeps working unchanged. Until then Pro
+   may still be active on your device. Your preferences and your Insights
+   data are untouched either way — they only ever existed in your browser.
 
 ### After the fourteen days
 

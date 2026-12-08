@@ -66,8 +66,12 @@ der kostenpflichtigen Version.
 (3) In beiden Fällen handelt es sich um eine **einmalige Zahlung**. Es gibt
 kein Abonnement, nichts verlängert sich und nichts läuft nach dem Kauf ab.
 
-(4) Alle Preise sind Endpreise. **Der Anbieter ist Kleinunternehmer im Sinne
-des § 19 UStG; Umsatzsteuer wird nicht ausgewiesen und nicht erhoben.**
+(4) Alle Preise sind Endpreise: der angezeigte Betrag ist der Betrag, der
+abgebucht wird. Der Anbieter ist Kleinunternehmer im Sinne des § 19 UStG. Die
+Steuerberechnung übernimmt der Zahlungsdienstleister anhand des Landes, aus
+dem gekauft wird; ob im Endpreis Umsatzsteuer enthalten ist, weist der
+Kaufbeleg aus. Die steuerliche Einordnung grenzüberschreitender Verkäufe wird
+derzeit geprüft, siehe [Impressum](impressum.de.md).
 
 (5) Maßgeblich ist der Preis, der im Popup zum Zeitpunkt des Kaufs angezeigt
 wird. Der Anbieter behält sich vor, Preise für künftige Käufe zu ändern;

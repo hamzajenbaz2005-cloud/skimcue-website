@@ -32,9 +32,20 @@ wird in der Regel innerhalb weniger Werktage beantwortet.
 Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:
 **DE454614347**
 
-**Kleinunternehmer gemäß § 19 UStG.** Es wird keine Umsatzsteuer ausgewiesen.
-Alle genannten Preise sind Endpreise; Umsatzsteuer wird nicht erhoben und kann
-daher auch nicht als Vorsteuer geltend gemacht werden.
+**Kleinunternehmer gemäß § 19 UStG.** Alle genannten Preise sind Endpreise:
+der angezeigte Betrag ist der Betrag, der abgebucht wird.
+
+Die Steuerberechnung übernimmt der Zahlungsdienstleister (Stripe Tax) anhand
+des Landes, aus dem gekauft wird; bei grenzüberschreitenden digitalen
+Leistungen an Verbraucher ist das Land des Käufers maßgeblich (§ 3a Abs. 5
+UStG). Ob und in welcher Höhe im Endpreis Umsatzsteuer enthalten ist, hängt
+deshalb vom Käufer ab und wird im Kaufbeleg ausgewiesen.
+
+> **[Noch offen]** Das Zusammenspiel der deutschen Kleinunternehmerregelung
+> mit der Besteuerung grenzüberschreitender digitaler Leistungen wird derzeit
+> steuerlich geprüft, ebenso die Teilnahme am besonderen Meldeverfahren nach
+> § 19a UStG oder am One-Stop-Shop. Diese Angabe wird mit dem Ergebnis
+> aktualisiert, bevor der Verkauf beginnt.
 
 ## Verbraucherstreitbeilegung
 

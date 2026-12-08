@@ -46,8 +46,17 @@ ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde
 ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser
 Rückzahlung Entgelte berechnet.
 
-Mit der Erstattung erlischt Ihre Pro-Lizenz. Die kostenlose Version bleibt
-Ihnen unverändert erhalten.
+Mit der Erstattung endet Ihr Recht, Pro zu nutzen. Die kostenlose Version
+bleibt Ihnen unverändert erhalten.
+
+**Wie die Lizenz technisch abgeschaltet wird.** Der Lizenzdienst
+ExtensionPay widerruft den bezahlten Status bei einer Einmalzahlung nicht
+von selbst, wenn die Zahlung erstattet wird; das muss der Anbieter dort
+gesondert veranlassen. Er tut das unmittelbar nach der Erstattung. Bis es
+umgesetzt ist, können die Pro-Funktionen auf Ihrem Gerät noch einige Tage
+weiterlaufen. Daraus entsteht Ihnen kein Nachteil: Das Geld ist bereits
+erstattet, es wird nichts nachberechnet, und es wird kein Wertersatz für
+diese Zeit verlangt.
 
 ### Vorzeitiges Erlöschen des Widerrufsrechts
 
@@ -126,10 +135,14 @@ aus Teil 1 nicht ein.
 4. Bis das Geld bei Ihnen ankommt, vergehen je nach Bank üblicherweise **fünf
    bis zehn Werktage**. Diese Zeit liegt bei den Zahlungsdienstleistern und
    den Banken, nicht beim Anbieter.
-5. Die Pro-Lizenz wird mit der Erstattung ungültig. Beim nächsten
-   Lizenzabgleich fällt die Erweiterung auf die kostenlose Version zurück, die
-   unverändert weiterläuft. Ihre Einstellungen und Ihre Insights-Daten bleiben
-   unberührt – sie liegen ohnehin nur in Ihrem Browser.
+5. Parallel dazu veranlasst der Anbieter beim Lizenzdienst, dass der bezahlte
+   Status entfernt wird. Dieser Schritt ist dort von Hand auszulösen und
+   geschieht nicht automatisch mit der Erstattung.
+6. Sobald das umgesetzt ist, fällt die Erweiterung beim nächsten
+   Lizenzabgleich auf die kostenlose Version zurück, die unverändert
+   weiterläuft. Bis dahin kann Pro auf Ihrem Gerät noch aktiv sein. Ihre
+   Einstellungen und Ihre Insights-Daten bleiben in jedem Fall unberührt –
+   sie liegen ohnehin nur in Ihrem Browser.
 
 ### Nach Ablauf der vierzehn Tage
 

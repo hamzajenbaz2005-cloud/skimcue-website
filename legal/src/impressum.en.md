@@ -34,8 +34,20 @@ VAT identification number pursuant to Section 27a of the German VAT Act:
 **DE454614347**
 
 **Small business under Section 19 of the German VAT Act
-(Kleinunternehmer gemäß § 19 UStG).** No VAT is shown. All prices stated are
-final prices; VAT is not levied and therefore cannot be reclaimed as input tax.
+(Kleinunternehmer gemäß § 19 UStG).** All prices stated are final prices: the
+amount shown is the amount charged.
+
+Tax is calculated by the payment provider (Stripe Tax) from the country the
+purchase is made from; for cross-border digital services to consumers the
+buyer's country governs (Section 3a(5) UStG). Whether the final price
+contains VAT, and how much, therefore depends on the buyer and is shown on
+the receipt.
+
+> **[Still open]** How the German small-business rule interacts with the
+> taxation of cross-border digital services is currently being checked with a
+> tax adviser, as is whether to use the special reporting procedure under
+> Section 19a UStG or the One-Stop-Shop. This statement will be updated with
+> the answer before anything goes on sale.
 
 ## Consumer dispute resolution
 
